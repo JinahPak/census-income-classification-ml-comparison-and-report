@@ -1,7 +1,7 @@
 # census-income-classification-ml-comparison-and-report
 course work of UBC CPSC 330
 
-This report and codes inside was written by @Jinah Pak
+This report and codes inside was written by @Jinah Pak but .ipynb file and structures was given by @UBC CPSC330 team
 
 We have historically piled some factors that affect how much income an individual possibly earns in free market economy. People always look for opportunities to maximize chances to earn more and increase their financial assets. We might be able to get some hints from this past dataset looking at conditions/features of individuals in the dataset. Even though this dataset is considered "old" but still worth looking since the finance or economy is one of the fields that is slow to change so there are still many overlapped aspects that we would want to consider to know the "secret."
 
