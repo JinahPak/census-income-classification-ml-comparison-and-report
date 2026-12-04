@@ -1,7 +1,5 @@
 # census-income-classification-ml-comparison-and-report
-course work of UBC CPSC 330
 
-This report and codes inside was written by @Jinah Pak but .ipynb file and structures was given by @UBC CPSC330 team
 
 We have historically piled some factors that affect how much income an individual possibly earns in free market economy. People always look for opportunities to maximize chances to earn more and increase their financial assets. We might be able to get some hints from this past dataset looking at conditions/features of individuals in the dataset. Even though this dataset is considered "old" but still worth looking since the finance or economy is one of the fields that is slow to change so there are still many overlapped aspects that we would want to consider to know the "secret."
 
@@ -22,3 +20,6 @@ Next, the third visual shows the relationship in between eduction and earning. T
 It's time to build a model that enables to predict if a new individual could earn more than 50k. We have a lot of types of algorithm for the model we can choose from, but for this case, I went for Decision Tree, KNN and RBF SVM. Decision Tree is like a person who asks True/False question to find a pattern out of those, KNN finds the neighbours to consider the target as its neighbours. RBF SVM uses some parameter to adjust the sensitivity to maximize the effectiveness of the model. For all models, I used cross validation method to split, train and test the data. Here, out of all models, RBF SVM shows the highest change of success for prediction at 0.852 when kNN is 0.836 and decision tree is 0.813 without much overfitting.
 
 However, we should be aware that there are some limits here in the dataset itself and don't entirely trust the result literally. As I mentioned earlier, this dataset is old, which means there must be some cultural/historical bias. Also, as we noticed about "capital.gain" earlier in EDA, this wouldn't neccessarily accurately reflect personal financial situation if an individual decides to move around their capitals to do something so it's 0. Obviously, models wouldn't consider about behind stories and possibly generate some wrong analysis about it. Lastly, there are many missing data. Even if we filled the gaps for the sake of model prediction, still that doesn't accurately reflect the individual reality to the conclusion. Therefore, It's always good to be aware of those limits when you see predictions from machine learning models.
+
+
+(This report and codes inside was written by @Jinah Pak but .ipynb file and structures was given by @UBC CPSC330 team)
