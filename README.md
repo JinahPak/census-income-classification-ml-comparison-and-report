@@ -22,4 +22,4 @@ It's time to build a model that enables to predict if a new individual could ear
 However, we should be aware that there are some limits here in the dataset itself and don't entirely trust the result literally. As I mentioned earlier, this dataset is old, which means there must be some cultural/historical bias. Also, as we noticed about "capital.gain" earlier in EDA, this wouldn't neccessarily accurately reflect personal financial situation if an individual decides to move around their capitals to do something so it's 0. Obviously, models wouldn't consider about behind stories and possibly generate some wrong analysis about it. Lastly, there are many missing data. Even if we filled the gaps for the sake of model prediction, still that doesn't accurately reflect the individual reality to the conclusion. Therefore, It's always good to be aware of those limits when you see predictions from machine learning models.
 
 
-(This report and codes inside was written by @Jinah Pak but .ipynb file and structures was given by @UBC CPSC330 team)
+(This report and codes inside were written by @Jinah Pak but .ipynb file and structures were given by @UBC CPSC330 team)
